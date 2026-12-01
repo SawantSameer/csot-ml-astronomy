@@ -24,6 +24,8 @@ Inspired by DevClub's Summer of Code, CSoT is the launchpad for freshers (and an
 
 > More tracks will land here as they're published.
 
+**Try it:** [`GalaxyScope/`](GalaxyScope/) is a deployable web app (FastAPI backend + frontend) that puts the ML-Astronomy models to work.
+
 ---
 
 ## ML in Astronomy — 5-Week Roadmap

@@ -1,0 +1,11 @@
+services:
+  galaxyscope:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      CLIP_MODE: lazy          # lazy | eager | off
+      LENS_THRESHOLD: "0.0"
+    volumes:
+      - hf-cache:/models       # keeps the CLIP download between restarts
+volumes:
+  hf-cache:
